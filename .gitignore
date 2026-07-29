@@ -1,4 +1,33 @@
 ```
-# Compiled files
+# Compiled and binary files
 *.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+libs/
+jars/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+target/
 ```
